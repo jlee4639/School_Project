@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Review Application</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <h1>Review Application</h1>
+    <form action="<%- processReviewAppUrl %>" method="post">
+        <div class="formContainer">
+            <label><Strong>Email Address:</Strong> <input type="email" name="email"></label>
+            <br>
+        </div>
+        <br>
+        <input type="reset" value="Reset">
+        <input type="submit" value="Submit Request">
+    </form>
+    <hr>
+    <a href="<%- homeUrl %>">HOME</a>
+</body>
+</html>

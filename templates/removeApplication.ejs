@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Remove Application</title>
+</head>
+<body>
+    <h1>Removing All Applicants</h1>
+    <form action="<%- processRemoveAppUrl %>" method="post">
+        <input type="submit" value="Remove all applicants">
+        <hr>
+        <a href="<%- homeUrl %>">HOME</a>
+    </form>
+    <script>
+        window.onsubmit = () => {
+            return window.confirm("Are you sure you want to remove all applications?\n");
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Application</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <h1>Application</h1>
+    <form action="<%- processAppUrl %>" method="post">
+        <div class="formContainer">
+            <label><strong>Name:</strong> <input type="text" name="name"></label>
+            <label><strong>Email:</strong> <input type="email" name="email"></label>
+            <br><br>
+            <label><strong>GPA:</strong> <input type="text" name="gpa"></label>
+            <br><br>
+            <label><strong>Background Information: </strong>
+                <br><textarea name="backgroundInfo" id="backgroundInfo" name="backgroundInfo"></textarea>
+            </label>
+        </div>
+        <br>
+        <input type="reset" value="Reset">
+        <input type="submit" value="Submit Application">
+    </form>
+    <hr>
+    <a href="<%- homeUrl %>">HOME</a>
+
+    <!-- When user presses submit -->
+    <script>
+		window.onsubmit = () => {
+            let text = "Are you sure you want to submit your application?\n";
+            text += "You will not be able to change your information once submitted.";
+			return window.confirm(text);
+		}
+	</script>
+</body>
+</html>
